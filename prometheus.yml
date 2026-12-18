@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: "obs-lab-app"
+    static_configs:
+      # Use host.docker.internal on Mac/Windows. On Linux, use your host IP or network_mode: host
+      - targets: ["host.docker.internal:3000"]
